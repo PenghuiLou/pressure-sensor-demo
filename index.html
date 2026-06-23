@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>万岁鲸压力传感器Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>万岁鲸压力传感器Demo</h1>
+        </div>
+
+        <div class="content">
+            <!-- 上方区域：生命体征曲线 -->
+            <div class="section">
+                <div class="section-title-wrapper">
+                    <div class="section-title">生命体征曲线</div>
+                    <div class="device-status">
+                        <span class="status-dot online" id="statusDot"></span>
+                        <span id="deviceStatus">设备状态: 在线</span>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <div class="chart-wrapper">
+                        <canvas id="vitalSignChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 下方区域：检测结果 -->
+            <div class="section">
+                <div class="section-title">检测结果</div>
+                <div class="result-card">
+                    <div class="result-item">
+                        <span class="result-label">是否在床</span>
+                        <span class="result-value yes" id="inBedStatus">是</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">生命体征</span>
+                        <span class="result-value normal" id="vitalSignStatus">正常</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="app.js?v=20240623"></script>
+</body>
+</html>
